@@ -1,0 +1,16 @@
+.troca-imagem {
+  width: 100%;
+  max-width: 800px; 
+  height: auto;
+  display: block;
+  margin: 0 auto; 
+}
+
+.imagem-hover {
+  content: url('adoravel-ilustracao-de-gatinhos-brincando-na-floresta-generative-ai.jpg');
+
+}
+
+.imagem-hover:hover {
+  content: url('personagem-assustador-de-tiro-medio-posando.jpg');
+}
